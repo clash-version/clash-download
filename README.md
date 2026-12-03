@@ -16,11 +16,13 @@
 </div>
 
 &emsp;&emsp;本仓库旨在为用户提供一份中立、客观的 Clash / Mihomo 生态客户端下载导航，掌握Clash / Mohomo社区动态，防非官方魔改版本可能带来的后门与安全风险。
-如果您觉得本项目有所帮助，欢迎点击右上角的 **⭐ Star** 给予支持！🔗 Fork 到本地以防失联。
+如果您觉得本项目有所帮助，欢迎点击右上角的 **⭐ Star** 给予支持！
 
 👉 [顶级直连路线，无视晚高峰，前往试用](https://iv.coolgo.me/aff.php?aff=4)
 
-👉 [快速安装示例](https://openetkit.com/quickly/install)
+👉 [快速安装示例](https://openetkit.com/quickly/install) 
+
+👉 [收藏此贴，防止失联](https://github.com/clash-version/clash-download/fork)
 
 ## 📊 客户端总览
 
