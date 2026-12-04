@@ -4,12 +4,12 @@
 -->
 
 <div align="center">
-  <h1>Clash / Mihomo 客户端导航 (2026年12月13号更新)</h1>
+  <h1>Clash / Mihomo 客户端导航 (2026年12月3号更新)</h1>
   <p>
     <b>Clash全平台代理客户端下载 | Windows / macOS / Android / iOS / Linux / OpenWRT</b>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Update-2026.12.3-brightgreen.svg" alt="Update">
+    <img src="https://img.shields.io/badge/Update-2026.2.3-brightgreen.svg" alt="Update">
     <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
     <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
   </p>
@@ -18,11 +18,12 @@
 &emsp;&emsp;本仓库旨在为用户提供一份中立、客观的 Clash / Mihomo 生态客户端下载导航，掌握Clash / Mohomo社区动态，防非官方魔改版本可能带来的后门与安全风险。
 如果您觉得本项目有所帮助，欢迎点击右上角的 **⭐ Star** 给予支持！
 
-👉 [顶级直连路线，无视晚高峰，前往试用](https://iv.coolgo.me/aff.php?aff=4)
+👉 [收藏此贴，防止失联](https://github.com/clash-version/clash-download/fork)
 
 👉 [快速安装示例](https://openetkit.com/quickly/install) 
 
-👉 [收藏此贴，防止失联](https://github.com/clash-version/clash-download/fork)
+👉 [顶级直连路线，无视晚高峰，前往试用](https://iv.coolgo.me/aff.php?aff=4)
+
 
 ## 📊 客户端总览
 
@@ -31,13 +32,13 @@
 | 客户端 | 维护状态 | 适配平台 | 下载/教程 | 仓库 |
 | :--- | :---: | :--- | :--- | :--- |
 | **[FlClashX](https://github.com/pluralplay/FlClashX)** | 🟢 | Win / Mac / Android / Linux | [前往](https://flclashx.com)|  [前往](https://github.com/pluralplay/FlClashX/releases) |
-| **[FlClash](https://github.com/chen08209/FlClash)** | 🟢 | Win / Mac / Android / Linux | [前往](https://clash.guide/flclash.html) |[前往](https://github.com/chen08209/FlClash/releases) |
-| **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)** | 🟢 | Win / Mac / Linux | [前往](https://clash.guide/clash-verge.html) | [前往](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
-| **[Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)** | 🟢 | Android | [前往](https://clash.guide/clash-meta-for-android.html) | [前往](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) |
+| **[FlClash](https://github.com/chen08209/FlClash)** | 🟢 | Win / Mac / Android / Linux | [前往](https://openetkit.com/flclashx/install) |[前往](https://github.com/chen08209/FlClash/releases) |
+| **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)** | 🟢 | Win / Mac / Linux | [前往](https://openetkit.com/clash-verge-rev/install) | [前往](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| **[Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)** | 🟢 | Android | [前往](https://openetkit.com/clash-meta-for-android/install) | [前往](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) |
 | **[Hiddify Next](https://github.com/hiddify/hiddify-app)** | 🟢 | Win / Mac / Android / iOS / Linux | [前往](https://clash.guide/hiddify.html) | [前往](https://github.com/hiddify/hiddify-app/releases) |
-| **[ClashMi](https://github.com/KaringX/clashmi)** | 🟢 | Win / Mac / Android / iOS / Linux | [前往](https://clash.guide/clashmi.html) |[前往](https://github.com/KaringX/clashmi/releases) |
+| **[ClashMi](https://github.com/KaringX/clashmi)** | 🟢 | Win / Mac / Android / iOS / Linux | [前往](https://openetkit.com/clashmi/install) |[前往](https://github.com/KaringX/clashmi/releases) |
 | **[V2rayN](https://github.com/2dust/v2rayN)** | 🟢 | Win / Mac / Linux | [前往](https://github.com/2dust/v2rayN/releases) | [前往](https://github.com/2dust/v2rayN/releases) |
-| **[ClashBox](https://github.com/xiaobaigroup/ClashBox)** | 🟢 | 鸿蒙 | [前往](https://clash.guide/clashbox.html) | [前往](https://github.com/xiaobaigroup/ClashBox/releases) |
+| **[ClashBox](https://github.com/xiaobaigroup/ClashBox)** | 🟢 | 鸿蒙 | [前往](https://openetkit.com/clashbox/install) | [前往](https://github.com/xiaobaigroup/ClashBox/releases) |
 | **[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)** | 🟢 | iOS | [App Store $2.99](https://apps.apple.com/us/app/shadowrocket/id932747118) | — |
 | **[Surge 5](https://apps.apple.com/us/app/surge-5/id1442620678)** | 🟢 | iOS | [App Store $4.99](https://apps.apple.com/us/app/surge-5/id1442620678) | — |
 | **[Spectre VPN](https://apps.apple.com/us/app/spectre-vpn/id1508712998)** | 🟢 | iOS | [App Store 免费](https://apps.apple.com/us/app/spectre-vpn/id1508712998) | — |
@@ -62,7 +63,7 @@
 | **macOS 苹果电脑** |[**Clash Verge Rev**](https://openetkit.com/clash-verge-rev/install) | [FlClashX](https://openetkit.com/flclashx/install) | 提供成熟的桌面级系统代理接管体验 |
 | **Android 安卓手机** | [**Clash Meta for Android**](https://openetkit.com/clash-meta-for-android) |[FlClashX](https://openetkit.com/flclashx/install)  | Mihomo 官方维护核心，社区广泛认可 |
 | **iOS / iPad 苹果设备**| [**Shadowrocket**](https://apps.apple.com/us/app/shadowrocket/id932747118) | [ClashMi](https://openetkit.com/clashmi/install) | iOS 端最经典的选择（小火箭），支持协议广泛且稳定 |
-| **HarmonyOS 鸿蒙原生**| [**ClashBox**](https://openetkit.com/clashbox/install) 需自签证书 | [桌易通方案](https://clash.guide/zyt-clash.html) | 匹配鸿蒙原生生态，基础代理稳定 |
+| **HarmonyOS 鸿蒙原生**| [**ClashBox**](https://openetkit.com/clashbox/install) 需自签证书 | [桌易通方案](https://openetkit.com/zhuoyitong) | 匹配鸿蒙原生生态，基础代理稳定 |
 | **路由器 / OpenWRT** | [**OpenClash**](https://openetkit.com/openclash/install) | ShellCrash | 适合高阶玩家实现全屋透明代理方案 |
 
 ---
@@ -83,7 +84,7 @@
 ### 3. [Clash Meta for Android (CMFA)](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
 * **适用人群：** Android 主力用户与硬核玩家。
 * **核心优势：** 基于强大的 Meta (Mihomo) 开源内核，对新协议和复杂网络环境的兼容性最强，是 Android 端的满分答卷。
-* **教程入口：** [CMFA 快速上手指南](https://clash.guide/clash-meta-for-android.html)
+* **教程入口：** [CMFA 快速上手指南](https://openetkit.com/clash-meta-for-android/install)
 
 ### 4. [Hiddify Next](https://github.com/hiddify/hiddify-app/releases)
 * **适用人群：** 免配置小白用户以及多协议（Sing-box）体验者。
